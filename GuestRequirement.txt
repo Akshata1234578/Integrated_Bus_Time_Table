@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class GuestRequirement {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String guestName, dietaryPreference;
+
+        System.out.print("Enter Guest Name: ");
+        guestName = sc.nextLine();
+
+        System.out.print("Enter Dietary Preference (Veg / Non-Veg / Vegan / Jain): ");
+        dietaryPreference = sc.nextLine();
+
+        System.out.println("\n--- Guest Requirement Summary ---");
+        System.out.println("Guest Name: " + guestName);
+        System.out.println("Dietary Preference: " + dietaryPreference);
+    }
+}
